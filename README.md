@@ -16,8 +16,19 @@
   <a href="https://wa.me/919998247729"><img src="./.github/assets/pill-whatsapp.svg" alt="WhatsApp" height="38" /></a>
 </p>
 
-<!-- Neofetch Pure-Black Terminal + Monochrome ASCII Art Portrait -->
-<img src="./.github/assets/terminal-bio.svg" alt="Manas Borisagar Terminal Identity" width="100%" />
+<!-- About Me Bento: Original Manas-Photo.jpg + TypeScript Architect Config (Mirrored from About.tsx) -->
+<table>
+  <tr>
+    <td width="30%" align="center" valign="middle" bgcolor="#000000">
+      <a href="https://resume-manas.netlify.app/">
+        <img src="./public/Manas-Photo.jpg" alt="Manas Borisagar" width="100%" />
+      </a>
+    </td>
+    <td width="70%" valign="middle" bgcolor="#000000">
+      <img src="./.github/assets/terminal-bio.svg" alt="Manas Borisagar — About Me & Architect Config" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <br />
 
