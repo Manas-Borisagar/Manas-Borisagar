@@ -2,7 +2,7 @@
 
 <!-- Pure Blacked Portfolio Hero (Mirrored from Hero.tsx) -->
 <a href="https://resume-manas.netlify.app/">
-  <img src="./.github/assets/hero-banner.svg" alt="Manas Borisagar — Full Stack Developer" width="100%" />
+  <img src="./.github/assets/hero-blacked.svg" alt="Manas Borisagar — Full Stack Developer" width="100%" />
 </a>
 
 <br /><br />
@@ -25,7 +25,7 @@
       </a>
     </td>
     <td width="70%" valign="middle" bgcolor="#000000">
-      <img src="./.github/assets/terminal-bio.svg" alt="Manas Borisagar — About Me & Architect Config" width="100%" />
+      <img src="./.github/assets/about-architect.svg" alt="Manas Borisagar — About Me & Architect Config" width="100%" />
     </td>
   </tr>
 </table>
@@ -38,7 +38,7 @@
 </div>
 
 <br />
-<img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
+<img src="./.github/assets/divider-v2.svg" alt="divider" width="100%" />
 <br />
 
 <!-- HIGH-PRIORITY PRODUCTION DEPLOYMENTS (Mirrored 50/50 Split from ProductionProjects.tsx) -->
@@ -114,7 +114,7 @@
 </table>
 
 <br />
-<img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
+<img src="./.github/assets/divider-v2.svg" alt="divider" width="100%" />
 <br />
 
 <!-- APPLIED AI & FACULTY OPTICS SPOTLIGHT -->
@@ -141,7 +141,7 @@
 </table>
 
 <br />
-<img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
+<img src="./.github/assets/divider-v2.svg" alt="divider" width="100%" />
 <br />
 
 <!-- CLIENT COMMISSIONS & SELECTED WORK -->
@@ -260,7 +260,7 @@
 </details>
 
 <br />
-<img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
+<img src="./.github/assets/divider-v2.svg" alt="divider" width="100%" />
 <br />
 
 <!-- PORTFOLIO ARCHITECTURE & MENTORSHIP COMPONENTS (MERNCard + OrbitSkills + ArchitectureConstellation + Experience) -->
@@ -271,13 +271,13 @@
   <br /><br />
   <img src="./.github/assets/orbit-skills.svg" alt="Orbital Skill Galaxy Component" width="100%" />
   <br /><br />
-  <img src="./.github/assets/tech-matrix.svg" alt="Architecture Constellation Component" width="100%" />
+  <img src="./.github/assets/constellation-v2.svg" alt="Architecture Constellation Component" width="100%" />
   <br /><br />
   <img src="./.github/assets/experience-timeline.svg" alt="Darshan University Mentorship Experience" width="100%" />
 </div>
 
 <br />
-<img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
+<img src="./.github/assets/divider-v2.svg" alt="divider" width="100%" />
 <br />
 
 <!-- PURE BLACKED GITHUB STATS & TELEMETRY -->
@@ -287,5 +287,5 @@
   <br /><br />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Manas-Borisagar&bg_color=000000&color=a1a1aa&line=ffffff&point=10b981&area=true&area_color=10b981&hide_border=false&border_color=27272a" alt="Contribution Graph" width="96%" />
   <br /><br />
-  <img src="./.github/assets/footer-wave.svg" alt="Manas Borisagar Footer" width="100%" />
+  <img src="./.github/assets/footer-v2.svg" alt="Manas Borisagar Footer" width="100%" />
 </div>
