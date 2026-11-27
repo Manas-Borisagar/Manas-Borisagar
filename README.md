@@ -1,227 +1,280 @@
 <div align="center">
 
-<!-- Animated Cybernetic Hero Banner -->
-<img src="./.github/assets/hero-banner.svg" alt="Manas Borisagar — Full Stack Developer" width="100%" />
-
-<br />
-
-<!-- Animated Typing Subhead -->
+<!-- Pure Blacked Portfolio Hero (Mirrored from Hero.tsx) -->
 <a href="https://resume-manas.netlify.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=3000&pause=900&color=34D399&center=true&vCenter=true&width=780&height=40&lines=Building+Live+Campus+%26+Production+Web+Platforms;React+%E2%80%A2+TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+Supabase;Deep-Learning+Optical+Systems+%26+High-Craft+Interfaces" alt="Animated Typing Tagline" />
+  <img src="./.github/assets/hero-banner.svg" alt="Manas Borisagar — Full Stack Developer" width="100%" />
 </a>
 
-<br />
+<br /><br />
 
-<!-- Quick Links + Live Profile Views -->
+<!-- Dark Monochrome Action Bar -->
 <p>
-  <a href="https://resume-manas.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-050507?style=for-the-badge&logo=vercel&logoColor=34D399" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/manas-borisagar-202925321/"><img src="https://img.shields.io/badge/LINKEDIN-050507?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:maanas.builds@gmail.com"><img src="https://img.shields.io/badge/EMAIL-050507?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" /></a>
-  <a href="https://wa.me/919998247729"><img src="https://img.shields.io/badge/WHATSAPP-050507?style=for-the-badge&logo=whatsapp&logoColor=34D399" alt="WhatsApp" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Manas-Borisagar&label=PROFILE+VIEWS&color=10b981&style=for-the-badge" alt="Profile Views" />
+  <a href="https://resume-manas.netlify.app/"><img src="./.github/assets/pill-portfolio.svg" alt="Portfolio" height="38" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/manas-borisagar-202925321/"><img src="./.github/assets/pill-linkedin.svg" alt="LinkedIn" height="38" /></a>&nbsp;
+  <a href="https://github.com/Manas-Borisagar"><img src="./.github/assets/pill-github.svg" alt="GitHub" height="38" /></a>&nbsp;
+  <a href="mailto:maanas.builds@gmail.com"><img src="./.github/assets/pill-email.svg" alt="Email" height="38" /></a>&nbsp;
+  <a href="https://wa.me/919998247729"><img src="./.github/assets/pill-whatsapp.svg" alt="WhatsApp" height="38" /></a>
 </p>
 
-<!-- Live Animated System Telemetry Dashboard -->
-<img src="./.github/assets/system-telemetry.svg" alt="Live Production Telemetry Dashboard" width="100%" />
+<!-- Neofetch Pure-Black Terminal + Monochrome ASCII Art Portrait -->
+<img src="./.github/assets/terminal-bio.svg" alt="Manas Borisagar Terminal Identity" width="100%" />
+
+<br />
+
+<!-- Portfolio About Highlights Strip (Problem Solver · Full Stack · Fast Learner · Quality First) -->
+<img src="./.github/assets/about-highlights.svg" alt="Core Engineering Highlights" width="100%" />
 
 </div>
 
+<br />
 <img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
+<br />
 
-## 👨‍💻 Engineering Identity
+<!-- HIGH-PRIORITY PRODUCTION DEPLOYMENTS (Mirrored 50/50 Split from ProductionProjects.tsx) -->
+<div align="center">
+  <img src="./.github/assets/section-header-production.svg" alt="Production Deployments" width="100%" />
+</div>
 
+<br />
+
+<!-- 01 / 04 : Zorko Somu Cafe (High Importance Live Campus Production) -->
 <table>
   <tr>
-    <td width="28%" align="center" valign="middle">
-      <img src="./public/Manas-Photo.jpg" alt="Manas Borisagar" width="220" />
-      <br /><br />
-      <strong>Manas Borisagar</strong>
-      <br /><sub>B.Tech Computer Science · Rajkot, IN</sub>
-    </td>
-    <td width="72%" valign="middle">
-      <img src="./.github/assets/terminal-bio.svg" alt="Manas Profile Terminal" width="100%" />
-      <br /><br />
-      <ul>
-        <li>🚀 <strong>Production First:</strong> Shipped live platforms serving real university users daily — <em>Zorko Somu Cafe</em>, <em>Typing Speed Test App</em>, <em>GraphVerse</em>, and <em>Placement Prep</em>.</li>
-        <li>👁️ <strong>Applied Computer Vision:</strong> Engineered <em>Smart Attendance Tracker</em> with deep-learning optical raised-hand sensing actively used by Darshan University professors to save lecture time.</li>
-        <li>🎓 <strong>Teaching Assistant (Darshan University):</strong> Mentored <em>Web Designing Batch 2025 (Sem 2)</em> &amp; <em>Batch - 2026 (Sem 1 · HTML, CSS, Tailwind CSS, Bootstrap)</em>.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
-
-## 🚀 Production Deployments (Real-World Systems)
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="52%" valign="middle" bgcolor="#000000">
       <a href="https://zorko-somu.cafe">
-        <img src="./public/projects/zorko-somu.webp" alt="Zorko Somu Cafe" width="100%" />
+        <img src="./.github/assets/chrome-zorko.svg" alt="zorko-somu.cafe" width="100%" />
+        <img src="./public/projects/zorko-somu.webp" alt="Zorko Somu Cafe Live Web Application" width="100%" />
       </a>
-      <br /><br />
-      <strong>🍔 Zorko Somu Cafe</strong> · <a href="https://zorko-somu.cafe"><code>zorko-somu.cafe</code></a>
-      <br /><sub>Darshan University Canteen · Smart Ordering &amp; Kitchen Queue System</sub>
-      <p>Eliminates peak-hour counter queues with live digital menus, item customization, and real-time order ticket tracking.</p>
-      <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Node.js / Express</code>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://typingspeedtestapp.com">
-        <img src="./public/projects/typing-speed.webp" alt="Typing Speed Test App" width="100%" />
+    <td width="48%" valign="middle" bgcolor="#000000">
+      <a href="https://zorko-somu.cafe">
+        <img src="./.github/assets/spotlight-zorko.svg" alt="Zorko Somu Cafe Spotlight Details" width="100%" />
       </a>
-      <br /><br />
-      <strong>⌨️ Typing Speed Test App</strong> · <a href="https://typingspeedtestapp.com"><code>typingspeedtestapp.com</code></a>
-      <br /><sub>Darshan University ASWDC Cell · Speed Diagnostics Platform</sub>
-      <p>Stateless zero-input-latency engine delivering sub-millisecond keystroke telemetry, real-time WPM/CPM, and accuracy analytics.</p>
-      <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>ASWDC Engine</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./public/projects/graphverse.webp" alt="GraphVerse" width="100%" />
-      <br /><br />
-      <strong>🕸️ GraphVerse</strong> · <code>Interactive Graph Theory Canvas</code>
-      <br /><sub>Academic &amp; Research Platform · 45 CS Topics</sub>
-      <p>Tactile drag-and-drop canvas for directed, undirected, and bipartite graphs with frame-by-frame BFS &amp; Dijkstra visualizers.</p>
-      <code>React</code> <code>TypeScript</code> <code>Interactive Canvas</code> <code>Tailwind CSS</code>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <img src="./public/projects/placement-prep.webp" alt="Placement Preparation App" height="300" />
-      <br /><br />
-      <div align="left">
-        <strong>📱 Placement Preparation App</strong> · <code>Mobile Application</code>
-        <br /><sub>Campus Career &amp; Aptitude Suite</sub>
-        <p>Mobile learning companion featuring structured video modules, curated aptitude drills, and timed mock test tracking.</p>
-        <code>Mobile App</code> <code>Mock Assessments</code> <code>Clean UI</code>
-      </div>
     </td>
   </tr>
 </table>
 
-<img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
+<br />
 
-## ⚡ Flagship Engineering &amp; Client Builds
+<!-- 02 / 04 : Typing Speed Test App (ASWDC Cell Production) -->
+<table>
+  <tr>
+    <td width="48%" valign="middle" bgcolor="#000000">
+      <a href="https://typingspeedtestapp.com">
+        <img src="./.github/assets/spotlight-typing.svg" alt="Typing Speed Test App Spotlight Details" width="100%" />
+      </a>
+    </td>
+    <td width="52%" valign="middle" bgcolor="#000000">
+      <a href="https://typingspeedtestapp.com">
+        <img src="./.github/assets/chrome-typing.svg" alt="typingspeedtestapp.com" width="100%" />
+        <img src="./public/projects/typing-speed.webp" alt="Typing Speed Test App Live Interface" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- 03 / 04 : Placement Preparation App (High Importance Mobile Production) -->
+<table>
+  <tr>
+    <td width="42%" align="center" valign="middle" bgcolor="#000000">
+      <img src="./public/projects/placement-prep.webp" alt="Placement Preparation Mobile App" height="410" />
+    </td>
+    <td width="58%" valign="middle" bgcolor="#000000">
+      <img src="./.github/assets/spotlight-placement.svg" alt="Placement Preparation App Spotlight Details" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- 04 / 04 : GraphVerse (Production Graph Theory Platform) -->
+<table>
+  <tr>
+    <td width="48%" valign="middle" bgcolor="#000000">
+      <img src="./.github/assets/spotlight-graphverse.svg" alt="GraphVerse Spotlight Details" width="100%" />
+    </td>
+    <td width="52%" valign="middle" bgcolor="#000000">
+      <img src="./.github/assets/chrome-graphverse.svg" alt="GraphVerse Interactive Canvas" width="100%" />
+      <img src="./public/projects/graphverse.webp" alt="GraphVerse Graph Theory Application" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<br />
+<img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
+<br />
+
+<!-- APPLIED AI & FACULTY OPTICS SPOTLIGHT -->
+<div align="center">
+  <img src="./.github/assets/section-header-ai.svg" alt="Optical Vision & Flagship Systems" width="100%" />
+</div>
+
+<br />
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="52%" valign="middle" bgcolor="#000000">
       <a href="https://du-attendance.pages.dev/">
-        <img src="./public/projects/smart-attendance.webp" alt="Smart Attendance Tracker" width="100%" />
+        <img src="./.github/assets/chrome-attendance.svg" alt="du-attendance.pages.dev" width="100%" />
+        <img src="./public/projects/smart-attendance.webp" alt="Smart Attendance Tracker Deep Learning Optics" width="100%" />
       </a>
-      <br /><br />
-      <strong>✋ Smart Attendance Tracker</strong> · <a href="https://du-attendance.pages.dev/"><code>du-attendance.pages.dev</code></a>
-      <p>Uses <strong>deep-learning optical hand tracking</strong> to sense raised hands automatically—adopted by Darshan University professors to eliminate manual roll-call overhead.</p>
-      <code>ReactJS</code> <code>Tailwind CSS</code> <code>Deep Learning Optics</code>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://mgmicrons.com">
-        <img src="./public/projects/mg-microns.webp" alt="MG Microns Website" width="100%" />
+    <td width="48%" valign="middle" bgcolor="#000000">
+      <a href="https://du-attendance.pages.dev/">
+        <img src="./.github/assets/spotlight-attendance.svg" alt="Smart Attendance Tracker Optical AI Details" width="100%" />
       </a>
-      <br /><br />
-      <strong>💎 MG Microns Website</strong> · <a href="https://mgmicrons.com"><code>mgmicrons.com</code></a>
-      <p>High-contrast corporate industrial showcase engineered with custom <strong>Three.js</strong> 3D elements and optimized static edge delivery.</p>
-      <code>ReactJS</code> <code>Three.js</code> <code>Tailwind CSS</code>
     </td>
   </tr>
+</table>
+
+<br />
+<img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
+<br />
+
+<!-- CLIENT COMMISSIONS & SELECTED WORK -->
+<div align="center">
+  <img src="./.github/assets/section-header-builds.svg" alt="Client Commissions & Selected Work" width="100%" />
+</div>
+
+<br />
+
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://drivenox.netlify.app/">
-        <img src="./public/projects/drivenox.webp" alt="DriveNox" width="100%" />
+    <td width="33%" valign="top" bgcolor="#000000">
+      <a href="https://mgmicrons.com">
+        <img src="./public/projects/mg-microns.webp" alt="MG Microns 3D Website" width="100%" />
       </a>
       <br /><br />
-      <strong>🚗 DriveNox</strong> · <a href="https://drivenox.netlify.app/"><code>drivenox.netlify.app</code></a>
-      <p>Full-stack carpooling platform connecting drivers and passengers with authentication, ride creation, route search, and booking.</p>
-      <code>ReactJS</code> <code>Tailwind CSS</code> <code>Full Stack</code>
+      <strong>MG Microns Website</strong> · <code>Client Project</code>
+      <br /><sub><a href="https://mgmicrons.com">mgmicrons.com</a> · React · Three.js · Tailwind</sub>
+      <p>High-contrast corporate industrial showcase engineered with custom Three.js 3D elements and optimized edge delivery.</p>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top" bgcolor="#000000">
       <a href="https://sahyog.pages.dev">
         <img src="./public/projects/sahyog.webp" alt="Sahyog Apartment Management" width="100%" />
       </a>
       <br /><br />
-      <strong>🏢 Sahyog Apartment Management</strong> · <a href="https://sahyog.pages.dev"><code>sahyog.pages.dev</code></a>
-      <p>Community operations portal powered by <strong>Supabase</strong> managing resident roles, visitor logs, notices, and maintenance requests.</p>
-      <code>ReactJS</code> <code>Supabase</code> <code>Tailwind CSS</code>
+      <strong>Sahyog Apartment Management</strong> · <code>Client Project</code>
+      <br /><sub><a href="https://sahyog.pages.dev">sahyog.pages.dev</a> · React · Supabase · Tailwind</sub>
+      <p>Full-stack community portal managing resident roles, visitor logs, maintenance requests, and real-time notices.</p>
+    </td>
+    <td width="33%" valign="top" bgcolor="#000000">
+      <a href="https://drivenox.netlify.app/">
+        <img src="./public/projects/drivenox.webp" alt="DriveNox Car Pooling" width="100%" />
+      </a>
+      <br /><br />
+      <strong>DriveNox Car Pooling</strong> · <code>Full Stack</code>
+      <br /><sub><a href="https://drivenox.netlify.app/">drivenox.netlify.app</a> · React · Auth · Routes</sub>
+      <p>Shared intercity carpooling engine connecting drivers and passengers with authentication, ride creation, and booking.</p>
     </td>
   </tr>
 </table>
 
 <details>
-  <summary><strong>📸 Expand Full Project Visual Vault (6 More Shipped Apps)</strong></summary>
+  <summary><strong>[ EXPAND COMPLETE PROJECT ARCHIVE — 9 MORE APPS &amp; CAMPUS SYSTEMS ]</strong></summary>
   <br />
   <table>
     <tr>
-      <td width="33%" align="center" valign="top">
+      <td width="33%" align="center" valign="top" bgcolor="#000000">
         <img src="./public/projects/bandhan-connect.webp" alt="Bandhan Connect" height="220" />
         <br /><strong>Bandhan Connect</strong>
         <br /><sub>Mobile Matrimony &amp; Discovery</sub>
       </td>
-      <td width="33%" align="center" valign="top">
+      <td width="33%" align="center" valign="top" bgcolor="#000000">
         <a href="https://expense-mgmt-manas.pages.dev/">
           <img src="./public/projects/expense-mgmt.webp" alt="Expense Management" width="100%" />
         </a>
         <br /><strong>Expense Management</strong>
-        <br /><sub>Category Analytics &amp; Ledger</sub>
+        <br /><sub>Financial Analytics &amp; Ledger</sub>
       </td>
-      <td width="33%" align="center" valign="top">
+      <td width="33%" align="center" valign="top" bgcolor="#000000">
         <a href="https://fakestore-du.netlify.app/">
-          <img src="./public/projects/online-shopping.webp" alt="Online Shopping" width="100%" />
+          <img src="./public/projects/online-shopping.webp" alt="Online Shopping Platform" width="100%" />
         </a>
         <br /><strong>Online Shopping Platform</strong>
-        <br /><sub>Storefront, Search &amp; Cart</sub>
+        <br /><sub>Responsive Storefront &amp; Cart</sub>
       </td>
     </tr>
     <tr>
-      <td width="33%" align="center" valign="top">
+      <td width="33%" align="center" valign="top" bgcolor="#000000">
         <a href="https://invoice-manas.netlify.app/">
           <img src="./public/projects/invoice-generator.webp" alt="Invoice Generator" width="100%" />
         </a>
         <br /><strong>Invoice Generator</strong>
-        <br /><sub>Live Billing &amp; PDF Export</sub>
+        <br /><sub>Live Billing &amp; PDF/HTML Export</sub>
       </td>
-      <td width="33%" align="center" valign="top">
+      <td width="33%" align="center" valign="top" bgcolor="#000000">
         <a href="https://bhagavadgita-du.netlify.app/">
           <img src="./public/projects/bhagavad-gita.webp" alt="Bhagavad Gita" width="100%" />
         </a>
         <br /><strong>Bhagavad Gita Reader</strong>
-        <br /><sub>Shlokas &amp; Commentary</sub>
+        <br /><sub>Shlokas &amp; Commentary Reader</sub>
       </td>
-      <td width="33%" align="center" valign="top">
+      <td width="33%" align="center" valign="top" bgcolor="#000000">
         <a href="https://increadible-india-du.netlify.app/">
           <img src="./public/projects/incredible-india.webp" alt="Incredible India" width="100%" />
         </a>
         <br /><strong>Incredible India</strong>
-        <br /><sub>Heritage &amp; Culture Guide</sub>
+        <br /><sub>Cultural &amp; Heritage Showcase</sub>
       </td>
     </tr>
   </table>
+  <br />
+  <div align="center">
+    <table>
+      <tr>
+        <th>Additional Engineered Web Systems</th>
+        <th>Domain</th>
+        <th>Scope</th>
+      </tr>
+      <tr>
+        <td><strong>Lab Management System</strong></td>
+        <td>Campus Infrastructure</td>
+        <td>Computer lab workstation allocation, inventory &amp; session scheduling web app</td>
+      </tr>
+      <tr>
+        <td><strong>OPD Management System</strong></td>
+        <td>Healthcare Operations</td>
+        <td>Outpatient queue ticketing, doctor scheduling &amp; clinical records web app</td>
+      </tr>
+      <tr>
+        <td><strong>ExamPilot</strong></td>
+        <td>Academic Assessment</td>
+        <td>Structured examination scheduling, seat allocation &amp; evaluation platform</td>
+      </tr>
+    </table>
+  </div>
 </details>
 
+<br />
 <img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
+<br />
 
-## 🛠️ Architecture &amp; Tech Stack
-
+<!-- PORTFOLIO ARCHITECTURE & MENTORSHIP COMPONENTS (MERNCard + OrbitSkills + ArchitectureConstellation + Experience) -->
 <div align="center">
-  <img src="./.github/assets/tech-matrix.svg" alt="Full Stack Architecture Flow" width="100%" />
+  <img src="./.github/assets/section-header-arch.svg" alt="Skills, Orbit & Experience" width="100%" />
   <br /><br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,bootstrap,threejs,nodejs,express,nestjs,mongodb,mysql,supabase,java,python,git,github,vite&perline=10&theme=dark" alt="Tech Stack Icons" />
-</div>
-
-<img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
-
-## 📊 GitHub Analytics &amp; Activity
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Manas-Borisagar&theme=matrix&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub Trophies" width="95%" />
+  <img src="./.github/assets/mern-card.svg" alt="MERN Stack Developer Component" width="100%" />
   <br /><br />
-  <img src="https://github-readme-stats.vercel.app/api?username=Manas-Borisagar&show_icons=true&theme=tokyonight&bg_color=050507&border_color=1f2937&title_color=34d399&icon_color=34d399&text_color=e4e4e7" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Manas-Borisagar&theme=tokyonight&background=050507&border=1f2937&ring=34d399&fire=34d399&currStreakLabel=34d399" height="175" alt="GitHub Streak" />
+  <img src="./.github/assets/orbit-skills.svg" alt="Orbital Skill Galaxy Component" width="100%" />
   <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Manas-Borisagar&bg_color=050507&color=a1a1aa&line=34d399&point=ffffff&area=true&area_color=10b981&hide_border=false&border_color=1f2937" alt="Contribution Graph" width="96%" />
+  <img src="./.github/assets/tech-matrix.svg" alt="Architecture Constellation Component" width="100%" />
+  <br /><br />
+  <img src="./.github/assets/experience-timeline.svg" alt="Darshan University Mentorship Experience" width="100%" />
 </div>
 
 <br />
+<img src="./.github/assets/section-divider.svg" alt="divider" width="100%" />
+<br />
 
+<!-- PURE BLACKED GITHUB STATS & TELEMETRY -->
 <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Manas-Borisagar&show_icons=true&theme=dark&bg_color=000000&border_color=27272a&title_color=ffffff&icon_color=10b981&text_color=a1a1aa" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Manas-Borisagar&theme=dark&background=000000&border=27272a&ring=ffffff&fire=10b981&currStreakLabel=ffffff&sideNums=ffffff&currStreakNum=ffffff" height="175" alt="GitHub Streak" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Manas-Borisagar&bg_color=000000&color=a1a1aa&line=ffffff&point=10b981&area=true&area_color=10b981&hide_border=false&border_color=27272a" alt="Contribution Graph" width="96%" />
+  <br /><br />
   <img src="./.github/assets/footer-wave.svg" alt="Manas Borisagar Footer" width="100%" />
 </div>

@@ -1,0 +1,23 @@
+<svg width="1200" height="114" viewBox="0 0 1200 114" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- About.tsx Highlights 4-Card Row (Problem Solver, Full Stack, Fast Learner, Quality First) -->
+  <g transform="translate(2, 6)">
+    <rect width="286" height="100" rx="16" fill="#09090b" stroke="#ffffff" stroke-opacity="0.10" />
+    <text x="24" y="34" fill="#ffffff" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="2">01 // FOCUS</text>
+    <text x="24" y="68" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="800">Problem Solver</text>
+  </g>
+  <g transform="translate(306, 6)">
+    <rect width="286" height="100" rx="16" fill="#09090b" stroke="#ffffff" stroke-opacity="0.10" />
+    <text x="24" y="34" fill="#a1a1aa" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="2">02 // ROLE</text>
+    <text x="24" y="68" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="800">Full Stack</text>
+  </g>
+  <g transform="translate(610, 6)">
+    <rect width="286" height="100" rx="16" fill="#09090b" stroke="#ffffff" stroke-opacity="0.10" />
+    <text x="24" y="34" fill="#a1a1aa" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="2">03 // TRAIT</text>
+    <text x="24" y="68" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="800">Fast Learner</text>
+  </g>
+  <g transform="translate(914, 6)">
+    <rect width="284" height="100" rx="16" fill="#09090b" stroke="#10b981" stroke-opacity="0.28" />
+    <text x="24" y="34" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="2">04 // PRINCIPLE</text>
+    <text x="24" y="68" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="800">Quality First</text>
+  </g>
+</svg>

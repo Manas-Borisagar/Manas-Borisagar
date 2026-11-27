@@ -1,0 +1,43 @@
+<svg width="680" height="440" viewBox="0 0 680 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="676" height="436" rx="20" fill="#000000" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.2" />
+
+  <text x="36" y="38" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500">Campus Career &amp; Aptitude Suite</text>
+  <text x="36" y="56" fill="#71717a" font-family="ui-monospace, Menlo, monospace" font-size="11">03 / 04 · Mobile Application</text>
+
+  <g transform="translate(522, 24)">
+    <rect width="126" height="26" rx="13" fill="#10b981" fill-opacity="0.10" stroke="#10b981" stroke-opacity="0.25" />
+    <circle cx="16" cy="13" r="3.5" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="72" y="17" text-anchor="middle" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">PRODUCTION</text>
+  </g>
+
+  <text x="36" y="106" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="900">Placement Preparation App</text>
+  <text x="36" y="132" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14">Mobile Aptitude, Coding &amp; Interview Readiness Companion</text>
+
+  <line x1="36" y1="152" x2="644" y2="152" stroke="#ffffff" stroke-opacity="0.08" />
+
+  <g transform="translate(36, 180)" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" fill="#d4d4d8">
+    <circle cx="5" cy="-4" r="3" fill="#10b981" /><text x="18" y="0">Structured chapter-by-chapter video lessons &amp; study tracks</text>
+    <circle cx="5" cy="24" r="3" fill="#10b981" /><text x="18" y="28">Curated quantitative aptitude banks &amp; timed mock drills</text>
+    <circle cx="5" cy="52" r="3" fill="#10b981" /><text x="18" y="56">Instant topic mastery tracking &amp; distraction-free mobile UX</text>
+  </g>
+
+  <g transform="translate(36, 266)" font-family="ui-monospace, Menlo, monospace">
+    <rect width="194" height="58" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.10" />
+    <text x="16" y="22" fill="#71717a" font-size="10">PLATFORM</text>
+    <text x="16" y="42" fill="#ffffff" font-size="13" font-weight="700">iOS &amp; Android UI</text>
+
+    <rect x="206" width="194" height="58" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.10" />
+    <text x="222" y="22" fill="#71717a" font-size="10">FOCUS</text>
+    <text x="222" y="42" fill="#ffffff" font-size="13" font-weight="700">Aptitude &amp; Mocks</text>
+
+    <rect x="412" width="196" height="58" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.10" />
+    <text x="428" y="22" fill="#71717a" font-size="10">STATUS</text>
+    <text x="428" y="42" fill="#34d399" font-size="13" font-weight="700">Production Mobile</text>
+  </g>
+
+  <text x="36" y="362" fill="#71717a" font-family="ui-monospace, Menlo, monospace" font-size="12">Mobile App · Video Study Modules · Interactive Assessments · Clean UI</text>
+  <rect x="36" y="380" width="218" height="36" rx="8" fill="#09090b" stroke="#ffffff" stroke-opacity="0.18" />
+  <text x="145" y="402" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600">PRODUCTION MOBILE SUITE</text>
+</svg>

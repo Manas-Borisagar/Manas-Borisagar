@@ -1,0 +1,53 @@
+<svg width="580" height="440" viewBox="0 0 580 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="576" height="436" rx="20" fill="#000000" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.2" />
+
+  <!-- Header Row matching ProductionProjects.tsx L174-198 -->
+  <text x="32" y="38" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500">Darshan University Canteen</text>
+  <text x="32" y="56" fill="#71717a" font-family="ui-monospace, Menlo, monospace" font-size="11">01 / 04 · Rajkot, Gujarat</text>
+
+  <g transform="translate(422, 24)">
+    <rect width="126" height="26" rx="13" fill="#10b981" fill-opacity="0.10" stroke="#10b981" stroke-opacity="0.25" />
+    <circle cx="16" cy="13" r="3.5" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="72" y="17" text-anchor="middle" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">PRODUCTION</text>
+  </g>
+
+  <!-- Title & Tagline -->
+  <text x="32" y="106" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="900">Zorko Somu Cafe</text>
+  <text x="32" y="132" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14">Smart Canteen Ordering &amp; Kitchen Queue System</text>
+
+  <line x1="32" y1="152" x2="548" y2="152" stroke="#ffffff" stroke-opacity="0.08" />
+
+  <!-- Highlights -->
+  <g transform="translate(32, 180)" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" fill="#d4d4d8">
+    <circle cx="5" cy="-4" r="3" fill="#10b981" /><text x="18" y="0">Live in active daily production at Darshan Univ. Canteen</text>
+    <circle cx="5" cy="24" r="3" fill="#10b981" /><text x="18" y="28">Eliminates peak-hour counter queues via smart order tickets</text>
+    <circle cx="5" cy="52" r="3" fill="#10b981" /><text x="18" y="56">Instant digital menu filtering, customization &amp; live pricing</text>
+  </g>
+
+  <!-- Stats Trio matching ProductionProjects.tsx -->
+  <g transform="translate(32, 266)" font-family="ui-monospace, Menlo, monospace">
+    <rect width="164" height="58" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.10" />
+    <text x="14" y="22" fill="#71717a" font-size="10">ENVIRONMENT</text>
+    <text x="14" y="42" fill="#ffffff" font-size="12" font-weight="700">Campus Canteen</text>
+
+    <rect x="176" width="164" height="58" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.10" />
+    <text x="190" y="22" fill="#71717a" font-size="10">STATUS</text>
+    <text x="190" y="42" fill="#34d399" font-size="12" font-weight="700">Live Production</text>
+
+    <rect x="352" width="164" height="58" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.10" />
+    <text x="366" y="22" fill="#71717a" font-size="10">IMPACT</text>
+    <text x="366" y="42" fill="#ffffff" font-size="12" font-weight="700">Zero-Queue Flow</text>
+  </g>
+
+  <!-- Tech Pills + Solid White CTA -->
+  <text x="32" y="356" fill="#71717a" font-family="ui-monospace, Menlo, monospace" font-size="11.5">React · TypeScript · Tailwind CSS · Node.js / Express</text>
+
+  <g transform="translate(32, 376)">
+    <polygon points="0,0 244,0 256,12 256,42 12,42 0,30" fill="#ffffff" />
+    <text x="128" y="25" text-anchor="middle" fill="#000000" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.6">
+      OPEN ZORKO-SOMU.CAFE ↗
+    </text>
+  </g>
+</svg>

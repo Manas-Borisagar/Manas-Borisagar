@@ -1,45 +1,71 @@
-<svg width="1200" height="210" viewBox="0 0 1200 210" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="2" y="2" width="1196" height="206" rx="18" fill="#06070a" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" />
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="1196" height="336" rx="22" fill="#09090b" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2" />
 
-  <text x="600" y="34" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
-    FULL-STACK ARCHITECTURE FLOW
+  <!-- Top Header matching ArchitectureConstellation.tsx L76-88 -->
+  <text x="42" y="40" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="2.6">
+    INTERACTIVE STACK MAP
+  </text>
+  <text x="42" y="70" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800">
+    Architecture Constellation
+  </text>
+  <text x="1158" y="64" text-anchor="end" fill="#71717a" font-family="ui-monospace, Menlo, monospace" font-size="11.5">
+    Tracing live production deployments across layers
   </text>
 
-  <!-- Animated Connecting Signal Paths -->
-  <path id="flow1" d="M 326 116 H 434" stroke="rgba(255,255,255,0.14)" stroke-width="2" />
-  <path id="flow2" d="M 766 116 H 874" stroke="rgba(255,255,255,0.14)" stroke-width="2" />
+  <!-- Left Stack Nodes -->
+  <g transform="translate(42, 98)">
+    <!-- Active White Node -->
+    <rect width="410" height="52" rx="14" fill="#ffffff" />
+    <text x="20" y="24" fill="#000000" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700">React / Next.js / TypeScript</text>
+    <text x="20" y="40" fill="#52525b" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Frontend Layer</text>
+    <text x="390" y="30" text-anchor="end" fill="#000000" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">4 builds</text>
 
-  <circle r="4" fill="#34d399">
-    <animateMotion dur="1.8s" repeatCount="indefinite" path="M 326 116 H 434" />
-  </circle>
-  <circle r="4" fill="#34d399">
-    <animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite" path="M 766 116 H 874" />
-  </circle>
+    <rect y="64" width="410" height="52" rx="14" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.10" />
+    <text x="20" y="88" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600">Node.js / Express / NestJS</text>
+    <text x="20" y="104" fill="#71717a" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Backend Layer</text>
+    <text x="390" y="94" text-anchor="end" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="11">3 builds</text>
 
-  <!-- Layer 1: Frontend -->
-  <g transform="translate(36, 56)">
-    <rect width="290" height="122" rx="14" fill="#0c0d12" stroke="rgba(52,211,153,0.35)" />
-    <text x="20" y="30" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">01 // INTERFACE LAYER</text>
-    <text x="20" y="56" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700">Frontend &amp; 3D UI</text>
-    <text x="20" y="84" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">React · Next.js · TypeScript</text>
-    <text x="20" y="104" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Tailwind CSS · Three.js · Motion</text>
+    <rect y="128" width="410" height="52" rx="14" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.10" />
+    <text x="20" y="152" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600">MongoDB / SQL / Supabase + Optics</text>
+    <text x="20" y="168" fill="#71717a" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Data &amp; Applied AI Layer</text>
+    <text x="390" y="158" text-anchor="end" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="11">5 builds</text>
   </g>
 
-  <!-- Layer 2: Backend -->
-  <g transform="translate(434, 56)">
-    <rect width="332" height="122" rx="14" fill="#0c0d12" stroke="rgba(255,255,255,0.16)" />
-    <text x="20" y="30" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">02 // ENGINE &amp; API LAYER</text>
-    <text x="20" y="56" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700">Backend &amp; Real-Time</text>
-    <text x="20" y="84" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Node.js · Express.js · NestJS</text>
-    <text x="20" y="104" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">REST APIs · Edge Functions · Auth</text>
+  <!-- Center Animated Bezier Signal Bridge (ArchitectureConstellation.tsx L131-152) -->
+  <g transform="translate(460, 98)">
+    <path d="M 0 92 C 110 92, 140 26, 250 26" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5" />
+    <path d="M 0 92 C 110 92, 140 92, 250 92" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5" />
+    <path d="M 0 92 C 110 92, 140 158, 250 158" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5" />
+
+    <path d="M 0 92 C 110 92, 140 26, 250 26" stroke="#34d399" stroke-width="2" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite" />
+    </path>
+    <path d="M 0 92 C 110 92, 140 92, 250 92" stroke="#34d399" stroke-width="2" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.4s" repeatCount="indefinite" />
+    </path>
+    <path d="M 0 92 C 110 92, 140 158, 250 158" stroke="#34d399" stroke-width="2" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.6s" repeatCount="indefinite" />
+    </path>
   </g>
 
-  <!-- Layer 3: Data & Vision -->
-  <g transform="translate(874, 56)">
-    <rect width="290" height="122" rx="14" fill="#0c0d12" stroke="rgba(52,211,153,0.35)" />
-    <text x="20" y="30" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">03 // DATA &amp; APPLIED AI</text>
-    <text x="20" y="56" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700">Storage &amp; Optics</text>
-    <text x="20" y="84" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">MongoDB · SQL · Supabase</text>
-    <text x="20" y="104" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Java · Python · Optical Vision</text>
+  <!-- Right Connected Deployments -->
+  <g transform="translate(718, 98)">
+    <rect width="440" height="52" rx="14" fill="#000000" stroke="#ffffff" stroke-opacity="0.12" />
+    <rect x="16" y="16" width="52" height="20" rx="5" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.3" />
+    <text x="42" y="30" text-anchor="middle" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">PROD</text>
+    <text x="82" y="31" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600">Zorko Somu Cafe · zorko-somu.cafe</text>
+    <text x="420" y="31" text-anchor="end" fill="#71717a" font-family="ui-monospace, Menlo, monospace" font-size="14">↗</text>
+
+    <rect y="64" width="440" height="52" rx="14" fill="#000000" stroke="#ffffff" stroke-opacity="0.12" />
+    <rect x="16" y="80" width="58" height="20" rx="5" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.3" />
+    <text x="45" y="94" text-anchor="middle" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">ASWDC</text>
+    <text x="88" y="95" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600">Typing Speed Test App</text>
+    <text x="420" y="95" text-anchor="end" fill="#71717a" font-family="ui-monospace, Menlo, monospace" font-size="14">↗</text>
+
+    <rect y="128" width="440" height="52" rx="14" fill="#000000" stroke="#ffffff" stroke-opacity="0.12" />
+    <rect x="16" y="144" width="58" height="20" rx="5" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.3" />
+    <text x="45" y="158" text-anchor="middle" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">OPTICS</text>
+    <text x="88" y="159" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600">Smart Attendance · Placement Prep · GraphVerse</text>
+    <text x="420" y="159" text-anchor="end" fill="#71717a" font-family="ui-monospace, Menlo, monospace" font-size="14">↗</text>
   </g>
 </svg>
