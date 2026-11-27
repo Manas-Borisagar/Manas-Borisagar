@@ -269,7 +269,7 @@
   <br /><br />
   <img src="./.github/assets/mern-card.svg" alt="MERN Stack Developer Component" width="100%" />
   <br /><br />
-  <img src="./.github/assets/orbit-skills.svg" alt="Orbital Skill Galaxy Component" width="100%" />
+  <img src="./.github/assets/neural-stack-engine.svg" alt="Full-Stack Compute Topology & Signal Matrix" width="100%" />
   <br /><br />
   <img src="./.github/assets/constellation-v2.svg" alt="Architecture Constellation Component" width="100%" />
   <br /><br />

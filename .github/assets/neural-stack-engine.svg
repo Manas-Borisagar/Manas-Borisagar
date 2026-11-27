@@ -1,0 +1,193 @@
+<svg width="1200" height="490" viewBox="0 0 1200 490" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="pcbDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#ffffff" fill-opacity="0.06" />
+    </pattern>
+    <radialGradient id="cpuGlow" cx="50%" cy="46%" r="40%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="busSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="pcbClip"><rect x="2" y="2" width="1196" height="486" rx="24" /></clipPath>
+  </defs>
+
+  <g clip-path="url(#pcbClip)">
+    <!-- Pure Black Motherboard Canvas -->
+    <rect x="2" y="2" width="1196" height="486" rx="24" fill="#000000" />
+    <rect x="2" y="2" width="1196" height="486" fill="url(#pcbDots)" />
+    <ellipse cx="600" cy="230" rx="420" ry="200" fill="url(#cpuGlow)" />
+
+    <!-- Top Header Strip -->
+    <text x="36" y="38" fill="#71717a" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="2.5">
+      [ FULL-STACK COMPUTE TOPOLOGY // LIVE SIGNAL MATRIX ]
+    </text>
+    <g transform="translate(974, 18)">
+      <rect width="194" height="28" rx="14" fill="#09090b" stroke="#ffffff" stroke-opacity="0.14" />
+      <circle cx="16" cy="14" r="3.5" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.3s" repeatCount="indefinite" />
+      </circle>
+      <text x="108" y="18" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">BUS ACTIVE · 60 FPS</text>
+    </g>
+    <line x1="36" y1="54" x2="1164" y2="54" stroke="#ffffff" stroke-opacity="0.08" />
+
+    <!-- PCB ORTHOGONAL CIRCUIT TRACES (LEFT -> CENTER DIE) -->
+    <g stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5" fill="none">
+      <path d="M 326 98 H 404 L 444 150 H 494" />
+      <path d="M 326 158 H 394 L 434 186 H 494" />
+      <path d="M 326 218 H 494" stroke="#10b981" stroke-opacity="0.35" />
+      <path d="M 326 278 H 394 L 434 250 H 494" />
+      <path d="M 326 338 H 404 L 444 286 H 494" />
+    </g>
+
+    <!-- ANIMATED DATA PACKETS (LEFT -> CENTER DIE) -->
+    <circle r="3.5" fill="#ffffff"><animateMotion dur="2.1s" repeatCount="indefinite" path="M 326 98 H 404 L 444 150 H 494" /></circle>
+    <circle r="3.5" fill="#a1a1aa"><animateMotion dur="2.4s" begin="0.4s" repeatCount="indefinite" path="M 326 158 H 394 L 434 186 H 494" /></circle>
+    <circle r="4" fill="#10b981"><animateMotion dur="1.6s" begin="0.2s" repeatCount="indefinite" path="M 326 218 H 494" /></circle>
+    <circle r="3.5" fill="#ffffff"><animateMotion dur="2.2s" begin="0.8s" repeatCount="indefinite" path="M 326 278 H 394 L 434 250 H 494" /></circle>
+    <circle r="3.5" fill="#10b981"><animateMotion dur="2.5s" begin="1.1s" repeatCount="indefinite" path="M 326 338 H 404 L 444 286 H 494" /></circle>
+
+    <!-- PCB ORTHOGONAL CIRCUIT TRACES (CENTER DIE -> RIGHT) -->
+    <g stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5" fill="none">
+      <path d="M 706 150 H 756 L 796 98 H 874" />
+      <path d="M 706 186 H 766 L 806 158 H 874" />
+      <path d="M 706 218 H 874" stroke="#10b981" stroke-opacity="0.35" />
+      <path d="M 706 250 H 766 L 806 278 H 874" />
+      <path d="M 706 286 H 756 L 796 338 H 874" />
+    </g>
+
+    <!-- ANIMATED DATA PACKETS (CENTER DIE -> RIGHT) -->
+    <circle r="3.5" fill="#ffffff"><animateMotion dur="2.0s" begin="0.3s" repeatCount="indefinite" path="M 706 150 H 756 L 796 98 H 874" /></circle>
+    <circle r="3.5" fill="#a1a1aa"><animateMotion dur="2.3s" begin="0.7s" repeatCount="indefinite" path="M 706 186 H 766 L 806 158 H 874" /></circle>
+    <circle r="4" fill="#10b981"><animateMotion dur="1.7s" begin="0.1s" repeatCount="indefinite" path="M 706 218 H 874" /></circle>
+    <circle r="3.5" fill="#10b981"><animateMotion dur="2.2s" begin="0.9s" repeatCount="indefinite" path="M 706 250 H 766 L 806 278 H 874" /></circle>
+    <circle r="3.5" fill="#ffffff"><animateMotion dur="2.4s" begin="0.5s" repeatCount="indefinite" path="M 706 286 H 756 L 796 338 H 874" /></circle>
+
+    <!-- LEFT STACK BLADE MODULES (Client & Interface Layer) -->
+    <g transform="translate(36, 74)" font-family="ui-monospace, Menlo, monospace">
+      <rect y="0" width="290" height="48" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.16" />
+      <circle cx="20" cy="24" r="3.5" fill="#ffffff" />
+      <text x="36" y="29" fill="#ffffff" font-size="13.5" font-weight="700">React 19 · Next.js</text>
+      <text x="272" y="28" text-anchor="end" fill="#71717a" font-size="10">UI CORE</text>
+
+      <rect y="60" width="290" height="48" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.14" />
+      <circle cx="20" cy="84" r="3.5" fill="#ffffff" />
+      <text x="36" y="89" fill="#ffffff" font-size="13.5" font-weight="700">TypeScript (Strict)</text>
+      <text x="272" y="88" text-anchor="end" fill="#71717a" font-size="10">TYPES</text>
+
+      <rect y="120" width="290" height="48" rx="12" fill="#09090b" stroke="#10b981" stroke-opacity="0.45" />
+      <circle cx="20" cy="144" r="4" fill="#10b981"><animate attributeName="opacity" values="1;0.35;1" dur="1.5s" repeatCount="indefinite" /></circle>
+      <text x="36" y="149" fill="#ffffff" font-size="13.5" font-weight="700">Tailwind CSS · Motion</text>
+      <text x="272" y="148" text-anchor="end" fill="#34d399" font-size="10">SYSTEMS</text>
+
+      <rect y="180" width="290" height="48" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.14" />
+      <circle cx="20" cy="204" r="3.5" fill="#a1a1aa" />
+      <text x="36" y="209" fill="#ffffff" font-size="13.5" font-weight="700">Three.js · WebGL Canvas</text>
+      <text x="272" y="208" text-anchor="end" fill="#71717a" font-size="10">3D WEB</text>
+
+      <rect y="240" width="290" height="48" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.14" />
+      <circle cx="20" cy="264" r="3.5" fill="#a1a1aa" />
+      <text x="36" y="269" fill="#ffffff" font-size="13.5" font-weight="700">HTML5 · CSS3 · Bootstrap</text>
+      <text x="272" y="268" text-anchor="end" fill="#71717a" font-size="10">FOUNDATION</text>
+    </g>
+
+    <!-- CENTRAL BLACKED PROCESSOR CORE (Replaces cheesy rotating orbit!) -->
+    <g transform="translate(600, 218)">
+      <!-- Chip Pins Top & Bottom -->
+      <g stroke="#52525b" stroke-width="2">
+        <line x1="-70" y1="-114" x2="-70" y2="-104" /><line x1="-42" y1="-114" x2="-42" y2="-104" /><line x1="-14" y1="-114" x2="-14" y2="-104" />
+        <line x1="14" y1="-114" x2="14" y2="-104" /><line x1="42" y1="-114" x2="42" y2="-104" /><line x1="70" y1="-114" x2="70" y2="-104" />
+        <line x1="-70" y1="104" x2="-70" y2="114" /><line x1="-42" y1="104" x2="-42" y2="114" /><line x1="-14" y1="104" x2="-14" y2="114" />
+        <line x1="14" y1="104" x2="14" y2="114" /><line x1="42" y1="104" x2="42" y2="114" /><line x1="70" y1="104" x2="70" y2="114" />
+      </g>
+
+      <!-- Outer Silicon Package -->
+      <rect x="-106" y="-104" width="212" height="208" rx="22" fill="#09090b" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5" />
+      <rect x="-86" y="-84" width="172" height="168" rx="14" fill="#000000" stroke="#ffffff" stroke-opacity="0.10" />
+
+      <!-- Crisp Corner Lock Brackets -->
+      <g stroke="#10b981" stroke-width="2">
+        <path d="M -78 -62 V -76 H -64" />
+        <path d="M 78 -62 V -76 H 64" />
+        <path d="M -78 62 V 76 H -64" />
+        <path d="M 78 62 V 76 H 64" />
+      </g>
+
+      <!-- Clean Counter-Rotating Geometric Reticle (No Text Inside Rotation!) -->
+      <circle r="54" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="10 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite" />
+      </circle>
+      <circle r="40" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="16 8">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Upright Centered Crisp Emblem & Labels -->
+      <text x="0" y="6" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, Menlo, monospace" font-size="24" font-weight="900">&lt;/&gt;</text>
+      <text x="0" y="-56" text-anchor="middle" fill="#71717a" font-family="ui-monospace, Menlo, monospace" font-size="9.5" letter-spacing="1.8">MANAS.CORE</text>
+      <text x="0" y="66" text-anchor="middle" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">PRODUCTION ENGINE</text>
+    </g>
+
+    <!-- RIGHT STACK BLADE MODULES (Backend, Data & Optical Vision) -->
+    <g transform="translate(874, 74)" font-family="ui-monospace, Menlo, monospace">
+      <rect y="0" width="290" height="48" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.16" />
+      <circle cx="270" cy="24" r="3.5" fill="#ffffff" />
+      <text x="18" y="29" fill="#ffffff" font-size="13.5" font-weight="700">Node.js · Express · Nest</text>
+      <text x="252" y="28" text-anchor="end" fill="#71717a" font-size="10">API</text>
+
+      <rect y="60" width="290" height="48" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.14" />
+      <circle cx="270" cy="84" r="3.5" fill="#ffffff" />
+      <text x="18" y="89" fill="#ffffff" font-size="13.5" font-weight="700">MongoDB · SQL / MySQL</text>
+      <text x="252" y="88" text-anchor="end" fill="#71717a" font-size="10">DATA</text>
+
+      <rect y="120" width="290" height="48" rx="12" fill="#09090b" stroke="#10b981" stroke-opacity="0.45" />
+      <circle cx="270" cy="144" r="4" fill="#10b981"><animate attributeName="opacity" values="1;0.35;1" dur="1.5s" repeatCount="indefinite" /></circle>
+      <text x="18" y="149" fill="#ffffff" font-size="13.5" font-weight="700">Deep Learning Optics</text>
+      <text x="252" y="148" text-anchor="end" fill="#34d399" font-size="10">VISION</text>
+
+      <rect y="180" width="290" height="48" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.14" />
+      <circle cx="270" cy="204" r="3.5" fill="#a1a1aa" />
+      <text x="18" y="209" fill="#ffffff" font-size="13.5" font-weight="700">Supabase · Cloud Edge</text>
+      <text x="252" y="208" text-anchor="end" fill="#71717a" font-size="10">BaaS</text>
+
+      <rect y="240" width="290" height="48" rx="12" fill="#09090b" stroke="#ffffff" stroke-opacity="0.14" />
+      <circle cx="270" cy="264" r="3.5" fill="#a1a1aa" />
+      <text x="18" y="269" fill="#ffffff" font-size="13.5" font-weight="700">Java · Python · DSA</text>
+      <text x="252" y="268" text-anchor="end" fill="#71717a" font-size="10">LOGIC</text>
+    </g>
+
+    <!-- BOTTOM BENCHMARK MATRIX STRIP -->
+    <g transform="translate(36, 392)" font-family="ui-monospace, Menlo, monospace">
+      <rect width="1128" height="72" rx="14" fill="#09090b" stroke="#ffffff" stroke-opacity="0.10" />
+
+      <!-- Meter 1 -->
+      <text x="24" y="28" fill="#a1a1aa" font-size="10.5">UI &amp; MOTION ARCHITECTURE</text>
+      <text x="254" y="28" text-anchor="end" fill="#ffffff" font-size="10.5" font-weight="700">96%</text>
+      <rect x="24" y="40" width="230" height="7" rx="3.5" fill="#18181b" />
+      <rect x="24" y="40" width="220" height="7" rx="3.5" fill="#ffffff" />
+
+      <!-- Meter 2 -->
+      <text x="304" y="28" fill="#a1a1aa" font-size="10.5">PRODUCTION APIS &amp; QUEUES</text>
+      <text x="534" y="28" text-anchor="end" fill="#ffffff" font-size="10.5" font-weight="700">94%</text>
+      <rect x="304" y="40" width="230" height="7" rx="3.5" fill="#18181b" />
+      <rect x="304" y="40" width="216" height="7" rx="3.5" fill="#10b981" />
+
+      <!-- Meter 3 -->
+      <text x="584" y="28" fill="#a1a1aa" font-size="10.5">DATABASES &amp; EDGE STATE</text>
+      <text x="814" y="28" text-anchor="end" fill="#ffffff" font-size="10.5" font-weight="700">91%</text>
+      <rect x="584" y="40" width="230" height="7" rx="3.5" fill="#18181b" />
+      <rect x="584" y="40" width="209" height="7" rx="3.5" fill="#ffffff" />
+
+      <!-- Meter 4 -->
+      <text x="864" y="28" fill="#34d399" font-size="10.5">DEEP OPTICS &amp; CANVAS</text>
+      <text x="1104" y="28" text-anchor="end" fill="#34d399" font-size="10.5" font-weight="700">92%</text>
+      <rect x="864" y="40" width="240" height="7" rx="3.5" fill="#18181b" />
+      <rect x="864" y="40" width="220" height="7" rx="3.5" fill="#10b981" />
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="486" rx="24" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2" />
+</svg>
