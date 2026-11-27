@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manas Borisagar — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #09090b;
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 28px 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #a1a1aa;
+      font-size: 12px;
+    }
+    .btn {
+      background: #ffffff;
+      color: #09090b;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn:hover { background: #e4e4e7; }
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 40px 44px;
+      box-shadow: 0 25px 80px rgba(0, 0, 0, 0.55);
+    }
+    header {
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+    }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #020617;
+    }
+    .role {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 8px;
+      font-size: 11px;
+      font-weight: 500;
+    }
+    a { color: var(--ink); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    section { margin-bottom: 16px; }
+    h2 {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--subtle);
+      margin-bottom: 8px;
+    }
+    .summary { font-size: 12px; color: #334155; }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 5px 24px;
+      font-size: 11.5px;
+      color: #334155;
+    }
+    .skills-grid strong { color: #020617; }
+    .proj-list { display: flex; flex-direction: column; gap: 11px; }
+    .proj-item {
+      border-left: 2px solid #cbd5e1;
+      padding-left: 12px;
+    }
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .item-title { font-size: 12.5px; font-weight: 700; color: #020617; }
+    .item-meta { font-size: 11px; color: var(--subtle); }
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: #475569;
+    }
+    .item-sub {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    ul {
+      margin-top: 3px;
+      padding-left: 15px;
+      font-size: 11.5px;
+      color: #334155;
+    }
+    li { margin-bottom: 2px; }
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+      border-top: 1.5px solid var(--border);
+      padding-top: 14px;
+      margin-bottom: 0;
+    }
+    .exp-item { margin-bottom: 9px; }
+    .proj-desc { font-size: 11px; color: #334155; margin-top: 2px; line-height: 1.42; }
+    @media (max-width: 640px) {
+      .page { padding: 24px 20px; }
+      .skills-grid, .bottom-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      @page { size: A4; margin: 10mm; }
+      body { background: #ffffff; padding: 0; }
+      .toolbar { display: none; }
+      .page {
+        max-width: 100%;
+        box-shadow: none;
+        border-radius: 0;
+        padding: 0;
+      }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>Manas Borisagar · 1-Page ATS Resume</span>
+    <button class="btn" onclick="window.print()">Save / Print PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <div class="header-top">
+        <div>
+          <h1>Manas Borisagar</h1>
+          <div class="role">Full Stack Developer · B.Tech Computer Science Student</div>
+        </div>
+        <div class="contact">
+          <span>Rajkot, Gujarat, India</span>
+          <a href="mailto:maanas.builds@gmail.com">maanas.builds@gmail.com</a>
+          <span>+91 99982 47729</span>
+        </div>
+      </div>
+      <div class="links">
+        <a href="https://resume-manas.netlify.app/" target="_blank" rel="noopener noreferrer">Portfolio: resume-manas.netlify.app</a>
+        <a href="https://github.com/Manas-Borisagar" target="_blank" rel="noopener noreferrer">GitHub: github.com/Manas-Borisagar</a>
+        <a href="https://www.linkedin.com/in/manas-borisagar-202925321/" target="_blank" rel="noopener noreferrer">LinkedIn: manas-borisagar</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profile Summary</h2>
+      <p class="summary">
+        Detail-oriented B.Tech Computer Science student and Full Stack Developer with a strong foundation in Data Structures &amp; Algorithms and production engineering. Experienced in architecting and deploying live web and mobile platforms while mentoring student cohorts as a Web Designing Teaching Assistant.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div><strong>Frontend:</strong> React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3, Bootstrap, Three.js</div>
+        <div><strong>Backend &amp; APIs:</strong> Node.js, Express.js, NestJS, REST APIs</div>
+        <div><strong>Databases &amp; BaaS:</strong> MongoDB, SQL, Supabase</div>
+        <div><strong>Languages &amp; CS:</strong> Java, Python, Data Structures, Algorithms, Git &amp; GitHub</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Key Projects</h2>
+      <div class="proj-list">
+        <div class="proj-item">
+          <div class="item-head">
+            <div><span class="item-title">Zorko Somu Cafe</span> <span class="item-meta">— Darshan University Canteen</span></div>
+            <a class="mono" href="https://zorko-somu.cafe" target="_blank" rel="noopener noreferrer">zorko-somu.cafe</a>
+          </div>
+          <div class="item-sub">Smart Canteen Ordering &amp; Kitchen Queue Management · React, TypeScript, Tailwind CSS, Node.js / Express</div>
+          <ul>
+            <li>Deployed live across Darshan University Canteen to eliminate physical counter queues with digital menus, item customization, and real-time order ticket tracking.</li>
+            <li>Engineered a mobile-first ordering flow optimized for peak campus rush hours.</li>
+          </ul>
+        </div>
+
+        <div class="proj-item">
+          <div class="item-head">
+            <div><span class="item-title">Typing Speed Test App</span> <span class="item-meta">— Darshan University ASWDC Cell</span></div>
+            <a class="mono" href="https://typingspeedtestapp.com" target="_blank" rel="noopener noreferrer">typingspeedtestapp.com</a>
+          </div>
+          <div class="item-sub">High-Precision Typing &amp; Speed Diagnostics Platform · React, TypeScript, Tailwind CSS</div>
+          <ul>
+            <li>Built in association with Darshan University ASWDC Cell, delivering sub-millisecond keystroke telemetry, real-time WPM/CPM calculation, and accuracy diagnostics.</li>
+            <li>Designed a stateless zero-input-latency engine supporting multiple difficulty modes and exam practice.</li>
+          </ul>
+        </div>
+
+        <div class="proj-item">
+          <div class="item-head">
+            <div><span class="item-title">GraphVerse</span> <span class="item-meta">— Academic &amp; Research Platform</span></div>
+            <span class="mono">Interactive Web App</span>
+          </div>
+          <div class="item-sub">Interactive Graph Theory &amp; Algorithm Visualizer · React, TypeScript, Interactive Canvas, Tailwind CSS</div>
+          <ul>
+            <li>Constructed a tactile drag-and-drop canvas for directed, undirected, and bipartite graphs with live vertex/edge metrics and frame-by-frame BFS/Dijkstra visualization.</li>
+            <li>Structured 45 interactive topics and a personal mastery dashboard across 5 core graph theory modules.</li>
+          </ul>
+        </div>
+
+        <div class="proj-item">
+          <div class="item-head">
+            <div><span class="item-title">Placement Preparation App</span> <span class="item-meta">— Campus Career Suite</span></div>
+            <span class="mono">Mobile Application</span>
+          </div>
+          <div class="item-sub">Mobile Aptitude, Coding &amp; Interview Readiness Companion · Mobile App, Timed Mock Assessments</div>
+          <ul>
+            <li>Developed a distraction-free mobile learning companion covering quantitative aptitude, logical reasoning, and technical placement prep.</li>
+            <li>Implemented chapter-wise video modules, curated question banks, and timed mock test tracking.</li>
+          </ul>
+        </div>
+
+        <div class="proj-item">
+          <div class="item-head">
+            <div><span class="item-title">Smart Attendance Tracker</span> <span class="item-meta">— Darshan University Faculty Tool</span></div>
+            <a class="mono" href="https://du-attendance.pages.dev/" target="_blank" rel="noopener noreferrer">du-attendance.pages.dev</a>
+          </div>
+          <div class="item-sub">Deep-Learning Optical Hand-Tracking &amp; Classroom Roll-Call System · ReactJS, Tailwind CSS, Deep Learning Optics</div>
+          <ul>
+            <li>Engineered optical deep-learning hand tracking that senses raised hands in real time to automate classroom attendance marking.</li>
+            <li>Adopted by Darshan University professors to save lecture time with live session telemetry, instant absent-roll copying, and WhatsApp summary export.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-grid">
+      <div>
+        <h2>Experience</h2>
+        <div class="exp-item">
+          <div class="item-head">
+            <span class="item-title">Teaching Assistant — Web Designing Batch 2025</span>
+            <span class="mono">Dec 2025 – Apr 2026</span>
+          </div>
+          <div class="item-meta">Darshan University · Semester 2 Students</div>
+          <p class="proj-desc">Mentored Semester 2 students in HTML, CSS, and Bootstrap during hands-on labs, helping them craft responsive, accessible UIs.</p>
+        </div>
+        <div class="exp-item" style="margin-bottom:0;">
+          <div class="item-head">
+            <span class="item-title">Teaching Assistant — Web Designing Batch - 2026</span>
+            <span class="mono">Jul 2026 – Dec 2026</span>
+          </div>
+          <div class="item-meta">Darshan University · Semester 1 Students</div>
+          <p class="proj-desc">Guided first-semester cohorts through foundational HTML, CSS, Tailwind CSS, and Bootstrap workflows in practical lab sessions.</p>
+        </div>
+      </div>
+
+      <div>
+        <h2>Education</h2>
+        <div class="item-title">B.Tech in Computer Science</div>
+        <div class="item-meta" style="margin-top:2px;">Darshan University · Rajkot, Gujarat</div>
+        <p class="proj-desc" style="margin-top:6px;">Core Focus: Data Structures &amp; Algorithms, Web Engineering, Database Systems, and Full-Stack Development.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

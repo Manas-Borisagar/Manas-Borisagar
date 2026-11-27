@@ -1,0 +1,188 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #000000;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #000000;
+  color: #ffffff;
+  overflow-x: clip;
+}
+
+/* Hide cursor only on desktop for custom cursor */
+@media (min-width: 769px) {
+  body {
+    cursor: none;
+  }
+}
+
+/* Custom Scrollbar - Dark & Sleek */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffffff;
+}
+
+/* Updated Glass Panel - Neutral Black/White */
+.glass-panel {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Selection Color */
+::selection {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* Utility for hiding scrollbar but keeping functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Smooth image reveal on hover (no continuous frame-by-frame filter repaints) */
+.auto-hover-image {
+  filter: grayscale(100%);
+  transform: scale(1);
+  transition: filter 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.auto-hover-image:hover {
+  filter: grayscale(0%);
+  transform: scale(1.025);
+}
+
+/* AI Chat Scrollbar */
+.ai-chat-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.ai-chat-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ai-chat-scrollbar::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 10px;
+}
+
+.ai-chat-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Blueprint X-Ray Inspection Mode */
+html.xray-mode body {
+  background-image:
+    linear-gradient(rgba(16, 185, 129, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(16, 185, 129, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+html.xray-mode section,
+html.xray-mode article {
+  outline: 1px dashed rgba(16, 185, 129, 0.32) !important;
+  outline-offset: -2px;
+}
+
+html.xray-mode section[id]::before {
+  content: "<" attr(id) " />";
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #34d399;
+  background: rgba(9, 9, 11, 0.9);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  padding: 2px 8px;
+  border-radius: 9999px;
+  z-index: 40;
+  pointer-events: none;
+}
+
+/* Clean A4 Resume Print Rules */
+@media print {
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  body.printing-resume #root > div > header,
+  body.printing-resume #root > div > main,
+  body.printing-resume #root > div > aside,
+  body.printing-resume #root > div > canvas,
+  body.printing-resume .resume-no-print {
+    display: none !important;
+  }
+
+  .resume-print-root {
+    position: static !important;
+    inset: auto !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    display: block !important;
+  }
+
+  .resume-modal-shell {
+    max-width: 100% !important;
+    max-height: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+
+  .resume-scroll-area {
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+  }
+
+  .resume-paper {
+    max-width: 100% !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+  }
+}

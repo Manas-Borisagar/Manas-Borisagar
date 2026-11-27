@@ -1,0 +1,32 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="1196" height="296" rx="16" fill="#07070a" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" />
+
+  <!-- macOS Terminal Header -->
+  <path d="M 2 18 A 16 16 0 0 1 18 2 H 1182 A 16 16 0 0 1 1198 18 V 40 H 2 Z" fill="#0e0e13" />
+  <line x1="2" y1="40" x2="1198" y2="40" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <circle cx="24" cy="21" r="5.5" fill="#fb7185" />
+  <circle cx="44" cy="21" r="5.5" fill="#fbbf24" />
+  <circle cx="64" cy="21" r="5.5" fill="#34d399" />
+  <text x="600" y="25" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    manas@rajkot — ~/portfolio/profile.json
+  </text>
+
+  <!-- Terminal Body -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
+    <text x="32" y="76" fill="#34d399">$ cat profile.json</text>
+
+    <text x="32" y="108" fill="#a1a1aa">{</text>
+    <text x="56" y="134" fill="#6ee7b7">"engineer"<tspan fill="#a1a1aa">: </tspan><tspan fill="#ffffff">"Manas Borisagar"</tspan><tspan fill="#a1a1aa">,</tspan></text>
+    <text x="56" y="160" fill="#6ee7b7">"education"<tspan fill="#a1a1aa">: </tspan><tspan fill="#ffffff">"B.Tech Computer Science @ Darshan University"</tspan><tspan fill="#a1a1aa">,</tspan></text>
+    <text x="56" y="186" fill="#6ee7b7">"mentorship"<tspan fill="#a1a1aa">: </tspan><tspan fill="#ffffff">"Teaching Assistant — Web Designing (Batch 2025 Sem 2 &amp; Batch 2026 Sem 1 · Tailwind CSS)"</tspan><tspan fill="#a1a1aa">,</tspan></text>
+    <text x="56" y="212" fill="#6ee7b7">"production"<tspan fill="#a1a1aa">: [</tspan><tspan fill="#f4f4f5">"zorko-somu.cafe"</tspan><tspan fill="#a1a1aa">, </tspan><tspan fill="#f4f4f5">"typingspeedtestapp.com"</tspan><tspan fill="#a1a1aa">, </tspan><tspan fill="#f4f4f5">"GraphVerse"</tspan><tspan fill="#a1a1aa">, </tspan><tspan fill="#f4f4f5">"Placement Prep"</tspan><tspan fill="#a1a1aa">],</tspan></text>
+    <text x="56" y="238" fill="#6ee7b7">"flagship_ai"<tspan fill="#a1a1aa">: </tspan><tspan fill="#ffffff">"Smart Attendance Tracker (Deep-Learning Optical Raised-Hand Sensing)"</tspan></text>
+    <text x="32" y="264" fill="#a1a1aa">}</text>
+
+    <!-- Blinking Prompt Cursor -->
+    <text x="32" y="286" fill="#34d399">$ _</text>
+    <rect x="48" y="274" width="8" height="15" fill="#34d399">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
